@@ -2,8 +2,8 @@ import puppeteer, { Browser, Page } from 'puppeteer';
 import fs from 'fs';
 import path from 'path';
 import os from 'os';
-import db from '../db.ts';
-import { CaptureResult, BatchCaptureResult, AppRow } from '../types.ts';
+import db from '../db';
+import { CaptureResult, BatchCaptureResult, AppRow } from '../types';
 
 const screenshotsDir = path.join(__dirname, '..', 'screenshots');
 

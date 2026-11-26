@@ -1,8 +1,8 @@
 import { Request, Response } from 'express';
 import fs from 'fs';
 import path from 'path';
-import db from '../db.ts';
-import { ScreenshotData, ScreenshotRow } from '../types.ts';
+import db from '../db';
+import { ScreenshotData, ScreenshotRow } from '../types';
 
 const screenshotsDir = path.join(__dirname, '..', 'screenshots');
 

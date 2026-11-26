@@ -1,5 +1,5 @@
 import express, { Router } from 'express';
-import * as screenshotController from '../controllers/screenshot.controller.ts';
+import * as screenshotController from '../controllers/screenshot.controller';
 
 const router: Router = express.Router();
 

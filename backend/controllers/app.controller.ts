@@ -1,6 +1,6 @@
 import { Request, Response } from 'express';
-import db from '../db.ts';
-import { AppData, AppRow } from '../types.ts';
+import db from '../db';
+import { AppData, AppRow } from '../types';
 
 export const createApp = (req: Request, res: Response): void => {
   const { appId, appName, description } = req.body as AppData;

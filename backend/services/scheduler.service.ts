@@ -1,5 +1,5 @@
 import cron, { ScheduledTask } from 'node-cron';
-import { captureAllAppsScreenshots } from './screenshot.service.ts';
+import { captureAllAppsScreenshots } from './screenshot.service';
 
 let scheduledJob: ScheduledTask | null = null;
 const DEFAULT_INTERVAL = '0 * * * *'; // Every hour it will screenshot the apps and save the screenshots in the screenshots folder.

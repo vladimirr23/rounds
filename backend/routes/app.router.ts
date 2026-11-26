@@ -1,5 +1,5 @@
 import express, { Router } from 'express';
-import * as appController from '../controllers/app.controller.ts';
+import * as appController from '../controllers/app.controller';
 
 const router: Router = express.Router();
 

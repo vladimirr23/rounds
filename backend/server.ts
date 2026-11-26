@@ -1,9 +1,9 @@
 import express, { Express, Request, Response } from 'express';
 import cors from 'cors';
 import bodyParser from 'body-parser';
-import appRouter from './routes/app.router.ts';
-import screenshotRouter from './routes/screenshot.router.ts';
-import { startScheduler, triggerImmediateCapture } from './services/scheduler.service.ts';
+import appRouter from './routes/app.router';
+import screenshotRouter from './routes/screenshot.router';
+import { startScheduler, triggerImmediateCapture } from './services/scheduler.service';
 
 const app: Express = express();
 const port: string | number = process.env.PORT || 3001;
